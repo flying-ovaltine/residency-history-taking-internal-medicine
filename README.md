@@ -1,6 +1,6 @@
 # 住培病史采集陪练（内科）· DSH 插件
 
-[English](README.en.md) | 中文 · **v1.4.0**
+[English](README.en.md) | 中文 · **v1.6.0**
 
 把「浙江省住培结业临床实践能力考核 · 病人接诊站 · 病史采集」这一站，在对话里完整跑一遍：
 
@@ -11,6 +11,10 @@
 **合格线 80 分，不是 60。** 这一站如此，插件里写死的就是 80。
 
 > 仅用于考试训练与教学模拟，不构成医疗建议。病例、病人、检查结果均为虚构；病例是按官方建议病种与真实临床特征编写的训练脚本，不是泄题。
+
+## v1.6.0 更新
+
+沿用 v1.4.0 的 DSH 适配代码（逻辑未变），素材升级到上游 v1.6.0：新增 SP 动作示范、首程书写模块、首程评分表 3 份底本，并更新了评分表、SP 扮演手册、实战模式、考官评分手册、人设与 SKILL.md（内部版本 1.6.5）。
 
 ## v1.4.0 新增：实战模式
 
@@ -75,7 +79,7 @@ residency-history-taking-internal-medicine/
 node --test test/smoke.mjs
 ```
 
-## 本版对上游 v1.4.0 的 DSH 适配（只改三处，不动业务逻辑）
+## DSH 适配（相对上游，只改三处，不动业务逻辑）
 
 1. **去掉 `@deepseek-ai/schemastery` 与 `export const Config`**：本机 profile 的 `node_modules` 里没有 `@deepseek-ai/*`，运行时 import 会 `ERR_MODULE_NOT_FOUND`（实测装上直接 activate 失败）。配置改为 `apply` 内默认值 + patch 的 `config` 覆盖。
 2. **`defineTool` 换成等价的本地恒等函数**：宿主只校验 `ToolDefinition` 结构。

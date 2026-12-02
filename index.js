@@ -2,7 +2,7 @@
  * dsh-osce-history-internal-medicine
  * 住培 / 规培结业考「病人接诊站 · 病史采集」陪练（内科）—— DeepSeek Harness 插件
  *
- * 本文件是 v1.4.0 的 DSH 适配版：实现与素材来自上游 v1.4.0，只做了三处必要改动
+ * 本文件基于上游 v1.6.0：实现沿用 v1.4.0 的 DSH 适配版（代码逻辑未变），素材换为 v1.6.0。
  * （见文件末尾「DSH 适配说明」）。
  *
  * 设计原则（改代码前先读这三条）：
@@ -541,7 +541,7 @@ export function apply(ctx, config) {
 
 
 /* ------------------------------------------------------------------ *
- * DSH 适配说明（相对上游 v1.4.0 的全部改动，三处，不改任何业务逻辑）
+ * DSH 适配说明（相对上游 v1.6.0 的全部改动，沿用 v1.4.0 适配版，不改任何业务逻辑）
  *
  * 1. 去掉 import z from '@deepseek-ai/schemastery' 与 export const Config：
  *    本机 profile 装的是应用内打包的宿主，profile 的 node_modules 里没有 @deepseek-ai/*，

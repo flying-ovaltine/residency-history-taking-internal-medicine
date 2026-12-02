@@ -1,6 +1,6 @@
 # Residency OSCE History-Taking Trainer (Internal Medicine) · DSH plugin
 
-English | [中文](README.md) · **v1.4.0**
+English | [中文](README.md) · **v1.6.0**
 
 Runs one complete station of China's residency graduation OSCE — **Patient Encounter · History Taking** — inside the chat:
 
